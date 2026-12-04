@@ -1,0 +1,17 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Editor files
+.vscode/
+.ipynb_checkpoints/
+
+# Raw datasets and captures
+data/raw/
+*.pcap
+*.pcapng
+
+# Preliminary implementation
+archive/
+implementation_review.txt

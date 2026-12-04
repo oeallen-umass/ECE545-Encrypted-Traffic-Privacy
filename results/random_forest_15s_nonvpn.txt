@@ -1,0 +1,16 @@
+Accuracy: 0.9437
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    BROWSING       0.91      0.99      0.95       500
+        CHAT       0.93      0.84      0.88       178
+          FT       0.89      0.88      0.89       204
+        MAIL       0.88      0.86      0.87        50
+         P2P       0.97      0.97      0.97       200
+   STREAMING       0.92      0.79      0.85        96
+        VOIP       1.00      0.99      0.99       565
+
+    accuracy                           0.94      1793
+   macro avg       0.93      0.90      0.91      1793
+weighted avg       0.94      0.94      0.94      1793

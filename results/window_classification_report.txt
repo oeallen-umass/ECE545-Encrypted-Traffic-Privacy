@@ -1,0 +1,17 @@
+Mean round accuracy: 0.7354
+Mean round macro F1: 0.7210
+Overall baseline accuracy: 0.3297
+Overall baseline macro F1: 0.2211
+Overall accuracy: 0.6813
+Overall macro F1: 0.6721
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    BROWSING       0.60      0.60      0.60        30
+   STREAMING       0.80      0.52      0.63        31
+        VOIP       0.68      0.93      0.79        30
+
+    accuracy                           0.68        91
+   macro avg       0.69      0.68      0.67        91
+weighted avg       0.70      0.68      0.67        91
